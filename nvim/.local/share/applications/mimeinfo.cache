@@ -1,0 +1,18 @@
+[MIME Cache]
+application/x-shellscript=nvim-terminal.desktop;
+text/english=nvim-terminal.desktop;
+text/plain=nvim-terminal.desktop;
+text/x-c=nvim-terminal.desktop;
+text/x-c++=nvim-terminal.desktop;
+text/x-c++hdr=nvim-terminal.desktop;
+text/x-c++src=nvim-terminal.desktop;
+text/x-chdr=nvim-terminal.desktop;
+text/x-csrc=nvim-terminal.desktop;
+text/x-java=nvim-terminal.desktop;
+text/x-makefile=nvim-terminal.desktop;
+text/x-moc=nvim-terminal.desktop;
+text/x-pascal=nvim-terminal.desktop;
+text/x-tcl=nvim-terminal.desktop;
+text/x-tex=nvim-terminal.desktop;
+x-scheme-handler/teamspeak=com.teamspeak.teamspeak.desktop;
+x-scheme-handler/ts3server=com.teamspeak.teamspeak.desktop;

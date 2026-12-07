@@ -1,6 +1,3 @@
-package.path = package.path .. ";./?.lua;./?/init.lua"
-local smw = require("plugins.split-monitor-workspaces")
-
 hl.monitor({
   output = "",
   mode = "highrr",
@@ -125,21 +122,20 @@ hl.bind("SUPER + right", hl.dsp.layout("cyclenext"))
 hl.bind("SUPER + up", hl.dsp.layout("cycleprev"))
 hl.bind("SUPER + down", hl.dsp.layout("cyclenext"))
 -- goto number
-smw.setup({ workspace_count = 5 })
-hl.bind("SUPER + 1", smw.workspace("1"))
-hl.bind("SUPER + 2", smw.workspace("2"))
-hl.bind("SUPER + 3", smw.workspace("3"))
-hl.bind("SUPER + 4", smw.workspace("4"))
-hl.bind("SUPER + 5", smw.workspace("5"))
+hl.bind("SUPER + 1", hl.dsp.focus({ workspace = 1 }))
+hl.bind("SUPER + 2", hl.dsp.focus({ workspace = 2 }))
+hl.bind("SUPER + 3", hl.dsp.focus({ workspace = 3 }))
+hl.bind("SUPER + 4", hl.dsp.focus({ workspace = 4 }))
+hl.bind("SUPER + 5", hl.dsp.focus({ workspace = 5 }))
 hl.bind("SUPER + 0", hl.dsp.workspace.toggle_special("special01"))
 hl.bind("SUPER + 9", hl.dsp.workspace.toggle_special("special02"))
 hl.bind("SUPER + 8", hl.dsp.workspace.toggle_special("special03"))
 -- move to number
-hl.bind("SUPER + CTRL + 1", smw.move_to_workspace("1"))
-hl.bind("SUPER + CTRL + 2", smw.move_to_workspace("2"))
-hl.bind("SUPER + CTRL + 3", smw.move_to_workspace("3"))
-hl.bind("SUPER + CTRL + 4", smw.move_to_workspace("4"))
-hl.bind("SUPER + CTRL + 5", smw.move_to_workspace("5"))
+hl.bind("SUPER + CTRL + 1", hl.dsp.window.move({ workspace = 1 }))
+hl.bind("SUPER + CTRL + 2", hl.dsp.window.move({ workspace = 2 }))
+hl.bind("SUPER + CTRL + 3", hl.dsp.window.move({ workspace = 3 }))
+hl.bind("SUPER + CTRL + 4", hl.dsp.window.move({ workspace = 4 }))
+hl.bind("SUPER + CTRL + 5", hl.dsp.window.move({ workspace = 5 }))
 hl.bind("SUPER + CTRL + 0", hl.dsp.window.move({ workspace = "special:special01" }))
 hl.bind("SUPER + CTRL + 9", hl.dsp.window.move({ workspace = "special:special02" }))
 hl.bind("SUPER + CTRL + 8", hl.dsp.window.move({ workspace = "special:special03" }))

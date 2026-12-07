@@ -9,9 +9,13 @@ alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 PS1='[\u@\h \W]\$ '
 
+export PATH="$HOME/.local/bin:$PATH"
+
 # ghcup
-export PATH=$PATH:~/.local/bin
 export PATH="$HOME/.cabal/bin:$HOME/.ghcup/bin:$PATH"
+
+# luarocks
+export PATH="$HOME/.luarocks/bin:$PATH"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
